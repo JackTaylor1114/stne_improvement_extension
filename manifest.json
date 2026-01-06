@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "STNE Improvement Extension",
+  "description": "Improvements for Space Trek: The New Empire",
+  "version": "1.0",
+  "options_page": "settings/settings.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.stne.net/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ],
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.stne.net/*"
+  ],
+  "icons": {
+    "48": "icon_48.png",
+    "128": "icon_128.png"
+  }
+}
